@@ -1,0 +1,8 @@
+{
+  "name": "atribuicao-origem-leads",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Origem de leads com motivo gravado e receita por canal em quatro modelos",
+  "engines": { "node": ">=20" },
+  "scripts": { "relatorio": "node relatorio.js", "test": "node --test atribuicao.test.js" }
+}
