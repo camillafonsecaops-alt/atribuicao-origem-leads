@@ -6,7 +6,7 @@
 
 "Qual canal traz mais receita?" tem mais de uma resposta certa, e a escolha da conta muda para onde vai a verba.
 
-Na base de exemplo, as mesmas 60 vendas dão ao **outbound 0% da receita pelo primeiro toque e 68% pelo último**. Quem olha um só modelo corta o canal que descobre ou o canal que fecha.
+Na base de exemplo, as mesmas 60 vendas dão ao **outbound 0% da receita pelo primeiro toque e 68% pelo último**. Quem olha um só modelo corre o risco de cortar o canal que descobre ou o canal que fecha.
 
 ![Quanto cada canal depende do modelo](imagens/amplitude.svg)
 
@@ -18,6 +18,8 @@ Na base de exemplo, as mesmas 60 vendas dão ao **outbound 0% da receita pelo pr
 | E-mail | 0% | 17% | 13% | 11% |
 | Mídia paga | 14% | 2% | 11% | 9% |
 | Indicação | 12% | 2% | 6% | 7% |
+
+Percentuais arredondados: a coluna "por posição" soma 101%.
 
 ## Como eu usaria isso em uma decisão
 
